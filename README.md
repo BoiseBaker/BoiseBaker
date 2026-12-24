@@ -1,16 +1,19 @@
-## Hi there 👋
+# Yo, I'm BoiseBaker 🐛
 
-<!--
-**BoiseBaker/BoiseBaker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+There is always a bug. Network engineer.
 
-Here are some ideas to get you started:
+- Dart
+- Python & Django
+- Elixir
+- PHP
+- SQL & PostgreSQL
+- 🎯 Interested in testing and databases
+- 🔭 Currently building a local-first app
+- 🌱 Learning Greek and Norwegian
+- 🔨 Building my dotfiles
+- 🧪 Exploring performance
+- 📚 Learning Kotlin and TypeScript
+- Big on podcasts
+- Will happily debate editor themes
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_That's all for now — have a great day._
